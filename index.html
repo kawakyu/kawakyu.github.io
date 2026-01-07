@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>河稲急行電鉄 | Kawana Express Railway</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <h1>河稲急行電鉄</h1>
+                <p class="logo-sub">Kawana Express Railway</p>
+            </div>
+            <nav class="nav">
+                <a href="#home">ホーム</a>
+                <a href="#route">路線図</a>
+                <a href="#timetable">時刻表</a>
+                <a href="#info">運行情報</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2 class="hero-title">快適な旅を、河急で</h2>
+            <p class="hero-subtitle">Comfortable Journey with Kawakyu</p>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <section class="info-banner">
+        <div class="container">
+            <div class="info-status">
+                <span class="status-icon">●</span>
+                <span class="status-text">全線正常運行中</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="route-section" id="route">
+        <div class="container">
+            <h2 class="section-title">路線案内</h2>
+
+            <div class="route-card">
+                <div class="route-header">
+                    <h3 class="route-name">河急本線</h3>
+                    <span class="route-badge main-line">Main Line</span>
+                </div>
+                <div class="route-info">
+                    <p class="route-desc">梅橋 ⇄ 松市街道</p>
+                    <div class="stations-list">
+                        <div class="station">梅橋</div>
+                        <div class="station-connector"></div>
+                        <div class="station">風崎</div>
+                        <div class="station-connector"></div>
+                        <div class="station">松市街道</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="route-card">
+                <div class="route-header">
+                    <h3 class="route-name">雑葉市線</h3>
+                    <span class="route-badge branch-line">Branch Line</span>
+                </div>
+                <div class="route-info">
+                    <p class="route-desc">風崎 ⇄ 雑葉</p>
+                    <div class="stations-list">
+                        <div class="station branch">風崎</div>
+                        <div class="station-connector branch"></div>
+                        <div class="station branch">雑葉</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="route-map">
+                <svg viewBox="0 0 800 400" class="line-diagram">
+                    <!-- 本線 -->
+                    <line x1="100" y1="200" x2="700" y2="200" class="line main" />
+                    <!-- 駅 -->
+                    <circle cx="100" cy="200" r="12" class="station-dot" />
+                    <text x="100" y="180" class="station-label">梅橋</text>
+
+                    <circle cx="400" cy="200" r="12" class="station-dot junction" />
+                    <text x="400" y="180" class="station-label">風崎</text>
+
+                    <circle cx="700" cy="200" r="12" class="station-dot" />
+                    <text x="700" y="180" class="station-label">松市街道</text>
+
+                    <!-- 雑葉市線 -->
+                    <line x1="400" y1="200" x2="400" y2="320" class="line branch" />
+                    <circle cx="400" cy="320" r="12" class="station-dot branch-dot" />
+                    <text x="400" y="345" class="station-label">雑葉</text>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🚄</div>
+                    <h3>高速運転</h3>
+                    <p>最新鋭の車両で快適な高速運転を実現</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⏱️</div>
+                    <h3>正確な運行</h3>
+                    <p>高精度のダイヤで定時運行を確保</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎫</div>
+                    <h3>便利な運賃</h3>
+                    <p>IC カード対応で快適な乗車体験</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="news-section">
+        <div class="container">
+            <h2 class="section-title">お知らせ</h2>
+            <div class="news-list">
+                <div class="news-item">
+                    <span class="news-date">2026.01.07</span>
+                    <span class="news-category info">お知らせ</span>
+                    <span class="news-title">新型車両の導入について</span>
+                </div>
+                <div class="news-item">
+                    <span class="news-date">2026.01.05</span>
+                    <span class="news-category info">お知らせ</span>
+                    <span class="news-title">雑葉市線 ダイヤ改正のお知らせ</span>
+                </div>
+                <div class="news-item">
+                    <span class="news-date">2026.01.01</span>
+                    <span class="news-category campaign">キャンペーン</span>
+                    <span class="news-title">新春お得な乗車券キャンペーン実施中</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>河稲急行電鉄</h3>
+                    <p>Kawana Express Railway</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#">企業情報</a>
+                    <a href="#">採用情報</a>
+                    <a href="#">お問い合わせ</a>
+                    <a href="#">プライバシーポリシー</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kawana Express Railway. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
